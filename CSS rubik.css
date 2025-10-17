@@ -1,0 +1,2051 @@
+.desktop {
+  display: flex;
+  flex-direction: column;
+  height: 5842px;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    180deg,
+    rgba(74, 107, 237, 1) 0%,
+    rgba(42, 61, 135, 1) 100%
+  );
+}
+
+.desktop .rectangle {
+  top: 5157px;
+  left: 1932px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .div {
+  top: 5159px;
+  left: 1742px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-2 {
+  top: 5160px;
+  left: 1553px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-3 {
+  top: 4970px;
+  left: 1931px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-4 {
+  top: 4972px;
+  left: 1742px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-5 {
+  top: 4783px;
+  left: 1931px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-6 {
+  top: 4784px;
+  left: 1741px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-7 {
+  top: 4013px;
+  left: -212px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .group {
+  position: absolute;
+  top: 4197px;
+  left: 1555px;
+  width: 547px;
+  height: 539px;
+  transform: rotate(179.60deg);
+}
+
+.desktop .rectangle-8 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 168px;
+  height: 165px;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-9 {
+  position: absolute;
+  top: 1px;
+  left: 190px;
+  width: 168px;
+  height: 165px;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-10 {
+  top: 0;
+  left: 379px;
+  width: 168px;
+  height: 165px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-11 {
+  position: absolute;
+  top: 187px;
+  left: 0;
+  width: 168px;
+  height: 165px;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-12 {
+  position: absolute;
+  top: 187px;
+  left: 190px;
+  width: 168px;
+  height: 165px;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-13 {
+  position: absolute;
+  top: 187px;
+  left: 379px;
+  width: 168px;
+  height: 165px;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-14 {
+  top: 374px;
+  left: 0;
+  width: 168px;
+  height: 165px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-15 {
+  position: absolute;
+  top: 374px;
+  left: 190px;
+  width: 168px;
+  height: 165px;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-16 {
+  position: absolute;
+  top: 374px;
+  left: 379px;
+  width: 168px;
+  height: 165px;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-17 {
+  top: 5159px;
+  left: 1317px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-18 {
+  top: 5160px;
+  left: 1127px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-19 {
+  top: 5162px;
+  left: 938px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-20 {
+  top: 4972px;
+  left: 1317px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-21 {
+  top: 4973px;
+  left: 1127px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-22 {
+  top: 4556px;
+  left: 481px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-23 {
+  top: 4786px;
+  left: 1126px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-24 {
+  top: 4787px;
+  left: 937px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-25 {
+  top: 4572px;
+  left: 1319px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-26 {
+  top: 4573px;
+  left: 1129px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-27 {
+  top: 4574px;
+  left: 940px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-28 {
+  top: 4242px;
+  left: 253px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-29 {
+  top: 3979px;
+  left: 474px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-30 {
+  top: 4387px;
+  left: 940px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-31 {
+  top: 3710px;
+  left: 445px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-32 {
+  top: 4199px;
+  left: 1129px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-33 {
+  top: 4383px;
+  left: 725px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .group-2 {
+  position: absolute;
+  top: 3611px;
+  left: 1554px;
+  width: 547px;
+  height: 539px;
+  transform: rotate(179.60deg);
+}
+
+.desktop .rectangle-34 {
+  top: 0;
+  left: 190px;
+  width: 168px;
+  height: 165px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-35 {
+  position: absolute;
+  top: 1px;
+  left: 379px;
+  width: 168px;
+  height: 165px;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-36 {
+  position: absolute;
+  top: 374px;
+  left: 1px;
+  width: 168px;
+  height: 165px;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .group-3 {
+  position: absolute;
+  top: 3024px;
+  left: 1556px;
+  width: 547px;
+  height: 539px;
+  transform: rotate(179.60deg);
+}
+
+.desktop .rectangle-37 {
+  top: 1px;
+  left: 1px;
+  width: 168px;
+  height: 165px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-38 {
+  top: 187px;
+  left: 1px;
+  width: 168px;
+  height: 165px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-39 {
+  top: 3986px;
+  left: 1318px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-40 {
+  top: 3987px;
+  left: 1128px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-41 {
+  top: 3989px;
+  left: 939px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-42 {
+  top: 3799px;
+  left: 1317px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-43 {
+  top: 3391px;
+  left: 597px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-44 {
+  top: 3672px;
+  left: 26px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-45 {
+  top: 3612px;
+  left: 1317px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-46 {
+  top: 3613px;
+  left: 1127px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-47 {
+  top: 3597px;
+  left: 717px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(179.60deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .group-4 {
+  position: absolute;
+  top: 3026px;
+  left: 941px;
+  width: 547px;
+  height: 539px;
+  transform: rotate(179.60deg);
+}
+
+.desktop .rectangle-48 {
+  top: 0;
+  left: 1px;
+  width: 168px;
+  height: 165px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-49 {
+  position: absolute;
+  top: 3931px;
+  left: 48px;
+  width: 800px;
+  height: 696px;
+  background-color: #ece507;
+}
+
+.desktop .rectangle-50 {
+  top: 946px;
+  left: 171px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-51 {
+  top: 1026px;
+  left: 343px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-52 {
+  top: 1106px;
+  left: 514px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-53 {
+  top: 1115px;
+  left: 91px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-54 {
+  top: 1195px;
+  left: 263px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-55 {
+  top: 1275px;
+  left: 434px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-56 {
+  top: 1284px;
+  left: 10px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-57 {
+  top: 1364px;
+  left: 182px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-58 {
+  top: 1445px;
+  left: 353px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-59 {
+  top: 1475px;
+  left: -84px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-60 {
+  top: 1555px;
+  left: 88px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-61 {
+  top: 1636px;
+  left: 259px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-62 {
+  top: 1644px;
+  left: -164px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-63 {
+  top: 1724px;
+  left: 8px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-64 {
+  top: 1805px;
+  left: 179px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-65 {
+  top: 1813px;
+  left: -245px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-66 {
+  top: 1894px;
+  left: -73px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-67 {
+  top: 1974px;
+  left: 98px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-68 {
+  top: 1209px;
+  left: 727px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-69 {
+  top: 1290px;
+  left: 898px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-70 {
+  top: 1370px;
+  left: 1070px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-71 {
+  top: 1378px;
+  left: 646px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-72 {
+  top: 1459px;
+  left: 818px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-73 {
+  top: 1539px;
+  left: 989px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-74 {
+  top: 1547px;
+  left: 566px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-75 {
+  top: 1628px;
+  left: 738px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-76 {
+  top: 1708px;
+  left: 909px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-77 {
+  top: 1738px;
+  left: 472px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-78 {
+  top: 1819px;
+  left: 644px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-79 {
+  top: 1899px;
+  left: 815px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-80 {
+  top: 1907px;
+  left: 391px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-81 {
+  top: 1988px;
+  left: 563px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-82 {
+  top: 2068px;
+  left: 734px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-83 {
+  top: 2076px;
+  left: 311px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-84 {
+  top: 2157px;
+  left: 483px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-85 {
+  top: 2237px;
+  left: 654px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-86 {
+  top: 2004px;
+  left: -335px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-87 {
+  top: 2085px;
+  left: -163px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-88 {
+  top: 2165px;
+  left: 8px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-89 {
+  top: 2173px;
+  left: -415px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-90 {
+  top: 2254px;
+  left: -243px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-91 {
+  top: 2334px;
+  left: -72px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-92 {
+  top: 2342px;
+  left: -496px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-93 {
+  top: 2423px;
+  left: -324px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-94 {
+  top: 2503px;
+  left: -153px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .group-5 {
+  position: absolute;
+  top: 2595px;
+  left: -688px;
+  width: 547px;
+  height: 539px;
+  transform: rotate(25.10deg);
+}
+
+.desktop .rectangle-95 {
+  top: 2267px;
+  left: 221px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-96 {
+  top: 2348px;
+  left: 392px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-97 {
+  top: 2428px;
+  left: 564px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-98 {
+  top: 2436px;
+  left: 140px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-99 {
+  top: 2517px;
+  left: 312px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-100 {
+  top: 2597px;
+  left: 483px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-101 {
+  top: 2606px;
+  left: 60px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-102 {
+  top: 2686px;
+  left: 232px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-103 {
+  top: 2766px;
+  left: 403px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-104 {
+  top: 2797px;
+  left: -34px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-105 {
+  top: 2877px;
+  left: 138px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-106 {
+  top: 2957px;
+  left: 309px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-107 {
+  top: 2966px;
+  left: -115px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-108 {
+  top: 3046px;
+  left: 57px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-109 {
+  top: 3126px;
+  left: 228px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-110 {
+  top: 3135px;
+  left: -195px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-111 {
+  top: 3215px;
+  left: -23px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-112 {
+  top: 3295px;
+  left: 148px;
+  width: 168px;
+  height: 165px;
+  transform: rotate(25.10deg);
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .text {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  top: 4809px;
+  left: 595px;
+  font-family: "Rubik-Medium", Helvetica;
+  font-weight: 500;
+  color: #172153;
+  font-size: 96px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-2 {
+  position: absolute;
+  top: 3820px;
+  left: 922px;
+  width: 620px;
+  font-family: "Rubik-Medium", Helvetica;
+  font-weight: 500;
+  color: #182254;
+  font-size: 96px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-113 {
+  position: absolute;
+  top: 2712px;
+  left: 764px;
+  width: 646px;
+  height: 597px;
+  background-color: #ece507;
+}
+
+.desktop .rubik-is-a-sans {
+  position: absolute;
+  top: 2776px;
+  right: 42px;
+  width: 580px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #182254;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .span {
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #182254;
+  font-size: 36px;
+  letter-spacing: 0;
+  position: relative;
+  left:30px
+}
+
+.desktop .text-wrapper-3 {
+  text-decoration: underline;
+}
+
+.desktop .a-geometric-sans {
+  position: absolute;
+  top: 629px;
+  left: 834px;
+  width: 739px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-6 {
+  position: absolute;
+  top: 200px;
+  left: 314px;
+  width: 429px;
+  height: 425px;
+  transform: rotate(25.25deg);
+}
+
+.desktop .rectangle-114 {
+  top: 0;
+  left: 0;
+  width: 132px;
+  height: 130px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-115 {
+  top: 0;
+  left: 149px;
+  width: 132px;
+  height: 130px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-116 {
+  top: 1px;
+  left: 298px;
+  width: 132px;
+  height: 130px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-117 {
+  top: 148px;
+  left: 0;
+  width: 132px;
+  height: 130px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-118 {
+  top: 148px;
+  left: 149px;
+  width: 132px;
+  height: 130px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-119 {
+  top: 148px;
+  left: 298px;
+  width: 132px;
+  height: 130px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-120 {
+  top: 295px;
+  left: 0;
+  width: 132px;
+  height: 130px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-121 {
+  top: 295px;
+  left: 149px;
+  width: 132px;
+  height: 130px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .rectangle-122 {
+  top: 295px;
+  left: 298px;
+  width: 132px;
+  height: 130px;
+  position: absolute;
+  background-color: #ede713;
+  border: 2px solid;
+  border-color: #465ec7;
+}
+
+.desktop .text-wrapper-4 {
+  position: absolute;
+  top: 287px;
+  left: 31px;
+  width: 600px;
+  font-family: "Rubik-Medium", Helvetica;
+  font-weight: 500;
+  color: #1c2962;
+  font-size: 210px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-5 {
+  position: absolute;
+  top: 1238px;
+  left: 513px;
+  width: 596px;
+  font-family: "Rubik-Medium", Helvetica;
+  font-weight: 500;
+  color: #172153;
+  font-size: 96px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-6 {
+  position: absolute;
+  top: 2575px;
+  left: 930px;
+  width: 956px;
+  font-family: "Rubik-Medium", Helvetica;
+  font-weight: 500;
+  color: #182254;
+  font-size: 96px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .image {
+  position: absolute;
+  top: 1384px;
+  left: 387px;
+  width: 651px;
+  height: 432px;
+  aspect-ratio: 1.51;
+  object-fit: cover;
+}
+
+.desktop .b-c-d-e-f-g-h-i-j-k {
+  position: absolute;
+  top: 3979px;
+  left: 69px;
+  width: 768px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #182254;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-7 {
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #182254;
+  font-size: 64px;
+  letter-spacing: 0;
+}
+
+.desktop .text-wrapper-8 {
+  font-size: 96px;
+}
+
+.desktop .rectangle-123 {
+  position: absolute;
+  top: 5009px;
+  left: 209px;
+  width: 200px;
+  height: 200px;
+  background-color: #ede713;
+}
+
+.desktop .rectangle-124 {
+  position: absolute;
+  top: 5009px;
+  left: 424px;
+  width: 200px;
+  height: 200px;
+  background-color: #ede713;
+}
+
+.desktop .rectangle-125 {
+  position: absolute;
+  top: 5222px;
+  left: 425px;
+  width: 200px;
+  height: 200px;
+  background-color: #ede713;
+  transform: rotate(89.92deg);
+}
+
+.desktop .rectangle-126 {
+  position: absolute;
+  top: 5437px;
+  left: 425px;
+  width: 200px;
+  height: 200px;
+  background-color: #ede713;
+}
+
+.desktop .rectangle-127 {
+  position: absolute;
+  top: 5437px;
+  left: 640px;
+  width: 200px;
+  height: 200px;
+  background-color: #ede713;
+  transform: rotate(89.92deg);
+}
+
+.desktop .text-wrapper-9 {
+  position: absolute;
+  top: 5037px;
+  left: 263px;
+  width: 139px;
+  font-family: "Rubik-Black", Helvetica;
+  font-weight: 900;
+  color: #172153;
+  font-size: 128px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-10 {
+  position: absolute;
+  top: 5037px;
+  left: 472px;
+  width: 244px;
+  font-family: "Rubik-Bold", Helvetica;
+  font-weight: 700;
+  color: #172153;
+  font-size: 128px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-11 {
+  position: absolute;
+  top: 5245px;
+  left: 481px;
+  width: 255px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #172153;
+  font-size: 128px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-12 {
+  position: absolute;
+  top: 5458px;
+  left: 506px;
+  width: 178px;
+  font-family: "Rubik-Medium", Helvetica;
+  font-weight: 500;
+  color: #172153;
+  font-size: 128px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-13 {
+  position: absolute;
+  top: 5458px;
+  left: 707px;
+  width: 221px;
+  font-family: "Rubik-Light", Helvetica;
+  font-weight: 300;
+  color: #172153;
+  font-size: 128px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-14 {
+  position: absolute;
+  top: 5110px;
+  left: 43px;
+  width: 272px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-128 {
+  position: absolute;
+  top: 5149px;
+  left: 36px;
+  width: 173px;
+  height: 5px;
+  background-color: #ede713;
+}
+
+.desktop .text-wrapper-15 {
+  position: absolute;
+  top: 5115px;
+  left: 688px;
+  width: 219px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-129 {
+  position: absolute;
+  top: 5152px;
+  left: 625px;
+  width: 173px;
+  height: 5px;
+  background-color: #ede713;
+}
+
+.desktop .text-wrapper-16 {
+  position: absolute;
+  top: 5541px;
+  left: 248px;
+  width: 412px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-130 {
+  position: absolute;
+  top: 5578px;
+  left: 252px;
+  width: 173px;
+  height: 5px;
+  background-color: #ede713;
+}
+
+.desktop .text-wrapper-17 {
+  position: absolute;
+  top: 5323px;
+  left: 235px;
+  width: 321px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-131 {
+  position: absolute;
+  top: 5360px;
+  left: 235px;
+  width: 201px;
+  height: 5px;
+  background-color: #ede713;
+}
+
+.desktop .text-wrapper-18 {
+  position: absolute;
+  top: 5537px;
+  left: 890px;
+  width: 304px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-132 {
+  position: absolute;
+  top: 5574px;
+  left: 841px;
+  width: 173px;
+  height: 5px;
+  background-color: #ede713;
+}
+
+.desktop .text-wrapper-19 {
+  position: absolute;
+  top: 460px;
+  left: 443px;
+  width: 974px;
+  font-family: "Rubik-Medium", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 160px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .philipp-hubert {
+  position: absolute;
+  top: 1822px;
+  left: 433px;
+  width: 767px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-20 {
+  position: absolute;
+  top: 1395px;
+  left: 224px;
+  width: 165px;
+  transform: rotate(25.06deg);
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 128px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-21 {
+  top: 1755px;
+  left: 42px;
+  width: 176px;
+  transform: rotate(25.69deg);
+  position: absolute;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 128px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-22 {
+  top: 2110px;
+  left: 346px;
+  width: 191px;
+  transform: rotate(27.84deg);
+  position: absolute;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 128px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-23 {
+  top: 2011px;
+  left: 599px;
+  width: 153px;
+  transform: rotate(23.99deg);
+  position: absolute;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 128px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-7 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 66px;
+  background-color: #ede713;
+}
+
+.desktop .designer {
+  position: absolute;
+  top: -30px;
+  left: 649px;
+  width: 226px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-24 {
+  position: absolute;
+  top: 8px;
+  left: 875px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-25 {
+  position: absolute;
+  top: 8px;
+  left: 1090px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-26 {
+  position: absolute;
+  top: 8px;
+  left: 1298px;
+  font-family: "Rubik-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+img {
+  position:absolute;
+  top: 1350px;
+  left:455px
+  
+  
+    
+  
+}
+  
+  
+  
+  
+  
+  
+  
